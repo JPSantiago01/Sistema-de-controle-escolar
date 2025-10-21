@@ -8,3 +8,4 @@ como cada tipo de coleção se adequa a diferentes necessidades: Lists para sequ
 para relações de chave-valor. O sistema oferece funcionalidades completas incluindo busca de alunos, cálculo de médias individuais
 e por disciplina, ranking dos melhores estudantes, etc.
 
+JOÃO PAULO MOURA SANTIAGO
